@@ -1,0 +1,6 @@
+.venv/
+dados/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+resultados_log.txt
